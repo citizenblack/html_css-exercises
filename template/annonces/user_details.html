@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Site d'annonce</title>
+    <script>
+        function showSection(section) {
+            document.getElementById('annonces-section').style.display = section === 'annonces' ? 'block' : 'none';
+            document.getElementById('avis-section').style.display = section === 'avis' ? 'block' : 'none';
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="flex flex-col sm:flex-row justify-between items-center p-4 bg-gray-800 text-white">
+        <h1 class="text-2xl font-bold">Site d'annonce</h1>
+        <nav>
+            <ul class="flex flex-col sm:flex-row sm:space-x-6 space-y-4 sm:space-y-0">
+                <li class="hover:underline cursor-pointer">+ Publier une annonce</li>
+                <li class="hover:underline cursor-pointer">Messages</li>
+                <li class="hover:underline cursor-pointer">User</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="container mx-auto p-6">
+
+        <section class="bg-white p-6 rounded shadow">
+            <div class="flex flex-col lg:flex-row justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <div class="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center text-white font-bold text-2xl">S</div>
+                    <div>
+                        <h2 class="text-2xl font-bold">Snow</h2>
+                        <p class="text-gray-500">4,9 (39 avis)</p>
+                        <p class="text-gray-500">Loire-Atlantique</p>
+                        <p class="text-gray-500">Dernière activité il y a 2 heures</p>
+                        <p class="text-gray-500">Répond en moyenne en 30 minutes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabs -->
+        <div class="flex justify-start mt-6 border-b border-gray-300">
+            <button onclick="showSection('annonces')" class="px-4 py-2 text-blue-600 border-b-2 border-blue-600">Annonces</button>
+            <button onclick="showSection('avis')" class="px-4 py-2 text-gray-600 hover:text-blue-600">Avis</button>
+        </div>
+
+        <!-- Annonces Section -->
+        <section id="annonces-section" class="bg-white p-6 rounded shadow mt-6">
+            <h3 class="text-2xl font-bold mb-4">Annonces</h3>
+            <div class="space-y-4">
+                <div class="bg-gray-50 p-4 rounded shadow">
+                    <h4 class="font-bold">Thermostat filaire programmable</h4>
+                    <p class="text-sm">20 €</p>
+                    <p class="text-sm">Bricolage</p>
+                    <p class="text-sm">La Baule-Escoublac 44500</p>
+                </div>
+                <!-- Add more annonces here -->
+            </div>
+        </section>
+
+        <!-- Avis Section -->
+        <section id="avis-section" class="bg-white p-6 rounded shadow mt-6 hidden">
+            <h3 class="text-2xl font-bold mb-4">Avis des Utilisateurs</h3>
+            <div id="comments" class="space-y-4">
+                <div class="bg-gray-50 p-4 rounded shadow">
+                    <p class="font-bold">John Doe <span class="text-sm text-gray-600">(4.5/5)</span></p>
+                    <p class="text-sm mt-2">"Super influenceur, très inspirant et original !"</p>
+                </div>
+                <div class="bg-gray-50 p-4 rounded shadow">
+                    <p class="font-bold">Jane Smith <span class="text-sm text-gray-600">(5/5)</span></p>
+                    <p class="text-sm mt-2">"J'adore ses voyages et ses photos sont magnifiques."</p>
+                </div>
+                <div class="bg-gray-50 p-4 rounded shadow">
+                    <p class="font-bold">User123 <span class="text-sm text-gray-600">(3.5/5)</span></p>
+                    <p class="text-sm mt-2">"Contenu intéressant mais parfois répétitif."</p>
+                </div>
+            </div>
+
+            <!-- Reply to a Comment -->
+            <h4 class="text-xl font-semibold mt-6">Ecrire un Avis</h4>
+            <form class="mt-4 space-y-4">
+                <textarea class="w-full border border-gray-300 rounded p-2" rows="4" placeholder="Écrivez votre réponse..."></textarea>
+                <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Publier l'avis</button>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="p-4 bg-gray-800 text-white">
+        <ul class="flex flex-col sm:flex-row justify-center space-x-6 space-y-4 sm:space-y-0">
+            <li class="hover:underline cursor-pointer">À propos</li>
+            <li class="hover:underline cursor-pointer">Blog</li>
+            <li class="hover:underline cursor-pointer">Politique de confidentialité</li>
+            <li class="hover:underline cursor-pointer">Conditions d'utilisation</li>
+        </ul>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+nav {
+    background-color: #FFFFFF;
+    height: 73px;
+    padding: 0px 75px;
+}
+
+nav .container {
+    height: 73px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .left {
+    width: 820px;
+    height: 49px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+nav .right {
+    width: 400px;
+    height: 49px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: end;
+}
+
+.left img {
+    height: 30px;
+    width: 30px;
+    margin-right: 12px;
+}
+
+.left .company-name label {
+    font-size: 25px;
+    color: #2A2A2A;
+    margin-right: 18px;
+    white-space: nowrap;
+}
+
+.left .company-name span {
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+.left .link-list {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+}
+
+.link-list a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #262626;
+    margin-right: 18px;
+}
+
+.right .ms-right-link, .right span, .right .profile-link {
+    text-decoration: none;
+    font-size: 16px;
+    color: #262626;
+    margin-right: 18px;
+}
+
+
+.right img {
+    height: 32px;
+    width: 32px;
+}

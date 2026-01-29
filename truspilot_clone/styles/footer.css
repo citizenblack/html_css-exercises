@@ -1,0 +1,143 @@
+footer {
+    background-color: #1C1C1C;
+    height: 790px;
+}
+
+/* @media (max-width: 750px) {
+    .container-footer {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 1000px) {
+    .container-footer {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+} */
+
+.container-footer {
+    width: 1280px;
+    height: 720px;
+    margin-right: 116px;
+    margin-left: 116px;
+    padding: 0 20px 64px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* footer part container*/
+
+.top-footer {
+    height: 140px;
+    display: flex;
+    align-items: center;
+}
+
+.middle-footer {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.bottom-footer {
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+/* footer logo*/
+.logo {
+    height: 32px;
+    width: 130px;
+}
+
+/* middle*/
+
+.about, .community, .businesses, .follow, .choose {
+    height: 465px;
+    width: 248px;
+    display: flex;
+    flex-direction: column;
+}
+
+.about h3, .community h3, .businesses h3, .follow h3, .choose h3 {
+    font-size: 16px;
+    color: #A0A09B;
+}
+
+.about > ul, .community > ul, .businesses > ul, .follow > ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.about > ul > li, .community > ul > li, .businesses > ul > li{
+    margin-bottom: 24px;
+    color: white;
+    font-size: 14px;
+}
+
+.about > ul > li:hover, .community > ul > li:hover, .businesses > ul > li:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.follow > ul > li > img {
+    height: 18px;
+    width: 18px;
+    margin-bottom: 24px;
+}
+
+.follow > ul > li > img:hover {
+    cursor: pointer;
+}
+
+.select {
+    background-attachment: white;
+    width: 258px;
+    height: 56px;
+    border-radius: 8px;
+    border-style: solid;
+    border-width: 2px;
+    padding: 16px 24px;
+    font-size: 16px;
+}
+
+
+/*bottom footer*/
+
+.bottom-footer-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.bottom-footer-list li{
+    font-size: 14px;
+    color: white;
+    margin-right: 24px;
+    cursor: pointer;
+}
+
+.bottom-footer-list li:hover{
+    text-decoration: underline;
+}
+
+.bottom-footer span {
+    font-size: 14px;
+    color: #A0A09B;
+    margin-top: 30px;
+}
+
+
+
+
+
+

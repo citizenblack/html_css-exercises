@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clonepilot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/nav.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/top-sidebar.css">
+    <link rel="stylesheet" href="styles/bottom-sidebar.css">
+    <link rel="stylesheet" href="styles/footer.css">
+</head>
+<body>
+    
+    <header>
+        <div class="header">
+            <div class="left-section">
+                <img class="trustpilot-logo" src="img/icons/logo-white.svg" alt="">
+            </div>
+            <div class="middle-section">
+                <button class="search-button">
+                    <img class="search-icon" src="img/icons/search.svg" alt="">
+                </button>
+                <input class="search-bar" type="text" placeholder="Search for a company or category...">
+            </div>
+            <div class="right-section">
+                <div class="category">Categories</div>
+                <div class="blog">Blog</div>
+                <div class="login">Log in</div>
+                <button class="button-business">For businesses</button>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="navbar">
+            <div class="nav-link">
+                <ul class="nav-ul-link">
+                    <li class="nav-first-link">Restaurants  Bars</li>
+                    <span class="nav-separator">&gt;</span>
+                    <li class="nav-second-link">African &amp; Pacific Cuisine</li>
+                </ul>
+            </div>
+            <div class="titles">
+                <h1 class="big-title">Best in African &amp; Pacific Cuisine</h1>
+                <p class="small-title">Compare the best companies in this category</p>            
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="sidebar">
+            <div class="top-sidebar">
+
+                <div class="location">
+                    <label class="location-label">Location</label>
+                    <div class="location-country">
+                        <select class="location-select" name="" id="">
+                            <option value="">Ghana</option>
+                            <option value="">Cameroon</option>
+                            <option value="">Palestine</option>
+                            <option value="">Burkina Faso</option>
+                            <option value="">France</option>
+                        </select>
+                    </div>
+                    <div class="location-city">
+                        <input class="location-input" type="text" placeholder="City or ZIP code">
+                    </div>
+                </div>
+
+                <div class="company-status">
+                    <label class="company-status-label">Company status</label>
+                    <div class="verified">
+                        <label>Verified</label>
+                        <input type="checkbox" name="" id="">
+                    </div>
+                    <div class="claimed">
+                        <label>Claimed</label>
+                        <input type="checkbox" name="" id="">
+                    </div>
+                </div>
+                <div class="subcategory">
+                    <label>Subcategories</label>
+                    <div class="subcategory-button">
+                        <button class="but1">African Restaurant</button>
+                        <button class="but2">Palestinian Restaurant</button>
+                        <button class="but3">French Restaurant</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="bottom-sidebar">
+                <div class="label">
+                    <label>Related categories</label>
+                    <span class="right-label">Show all</span>
+                </div>
+                <div class="list">
+                    <div class="list1">
+                        <label>Bars & cafes</label>
+                        <span>222</span>
+                    </div>
+                    <div class="list2">
+                        <label>Chinese & Korean Cuisine</label>
+                        <span>13</span>
+                    </div>
+                    <div class="list3">
+                        <label>European Cuisine</label>
+                        <span>13</span>
+                    </div>
+                    <div class="list4">
+                        <label>General Restaurants</label>
+                        <span>957</span>
+                    </div>
+                    <div class="list5">
+                        <label>Japanese Cuisine</label>
+                        <span>18</span>
+                    </div>
+                    <div class="list6">
+                        <label>Mediterranean Cuisine</label>
+                        <span>109</span>
+                    </div>
+                    <div class="list7">
+                        <label>Middle Eastern Cuisine</label>
+                        <span>12</span>
+                    </div>
+                    <div class="list8">
+                        <label>North é South American Cuisine</label>
+                        <span>88</span>
+                    </div>
+                    <div class="list9">
+                        <label>Southeast Asian Cuisine</label>
+                        <span>58</span>
+                    </div>
+                    <div class="list0">
+                        <label>Takeaway</label>
+                        <span>956</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-div">
+            <div class="sort-and-result">
+                <label class="result-value">1-5 of 5 results</label>
+                <div class="sort">
+                    <p class="sort-by">Sort By</p>
+                    <select class="sort-select" name="" id="" >
+                        <option value="">Most relevant</option>
+                        <option value="">Highest number of reviews</option>
+                        <option value="">Most recent reviews</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="infos">
+                <p>What does sorting by relevance mean? <span>Read more</span></p>
+            </div>
+
+            <div class="box">
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img class="image-size" src="img/thumbnails/logo.avif" alt="">
+                    </div>
+                    <div class="company-info">
+                        <p class="company-name">cafe1904.co.za</p>
+                        <p class="company-name2">cafe1904.co.za</p>
+                        <div class="company-info-stats">
+                            <img src="img/stars-3.5.svg" alt="">
+                            <span class="trustcore-review">
+                                <span class="trustcore">Trustscore</span>
+                                <span class="separator">&#124;</span>
+                                <span class="review">1 review</span>
+                            </span>
+                        </div>
+                        <p class="city">Capetown, United States</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="company-review-dropdown">
+                    <div class="review-icons">
+                        <img class="icon1" src="img/earth.png" alt="">
+                        <img class="icon2" src="img/message.png" alt="">
+                        <img class="icon3" src="img/phone.png" alt="">
+                    </div>
+                    <div class="review-category">
+                        <span class="symbols">&#124;</span>
+                        <span class="category-name">South African Restaurant</span>
+                    </div>
+                    <div class="open-dropdown">
+                        <span>Latest review</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img class="image-size" src="img/thumbnails/logo1.avif" alt="">
+                    </div>
+                    <div class="company-info">
+                        <p class="company-name">cafe1904.co.za</p>
+                        <p class="company-name2">cafe1904.co.za</p>
+                        <div class="company-info-stats">
+                            <img src="img/stars-3.5.svg" alt="">
+                            <span class="trustcore-review">
+                                <span class="trustcore">Trustscore</span>
+                                <span class="separator">&#124;</span>
+                                <span class="review">1 review</span>
+                            </span>
+                        </div>
+                        <p class="city">Capetown, United States</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="company-review-dropdown">
+                    <div class="review-icons">
+                        <img class="icon1" src="img/earth.png" alt="">
+                        <img class="icon2" src="img/message.png" alt="">
+                        <img class="icon3" src="img/phone.png" alt="">
+                    </div>
+                    <div class="review-category">
+                        <span class="symbols">&#124;</span>
+                        <span class="category-name">South African Restaurant</span>
+                    </div>
+                    <div class="open-dropdown">
+                        <span>Latest review</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="img/thumbnails/logo2.avif" alt="">
+                    </div>
+                    <div class="company-info">
+                        <p class="company-name">cafe1904.co.za</p>
+                        <p class="company-name2">cafe1904.co.za</p>
+                        <div class="company-info-stats">
+                            <img src="img/stars-3.5.svg" alt="">
+                            <span class="trustcore-review">
+                                <span class="trustcore">Trustscore</span>
+                                <span class="separator">&#124;</span>
+                                <span class="review">1 review</span>
+                            </span>
+                        </div>
+                        <p class="city">Capetown, United States</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="company-review-dropdown">
+                    <div class="review-icons">
+                        <img class="icon1" src="img/earth.png" alt="">
+                        <img class="icon2" src="img/message.png" alt="">
+                        <img class="icon3" src="img/phone.png" alt="">
+                    </div>
+                    <div class="review-category">
+                        <span class="symbols">&#124;</span>
+                        <span class="category-name">South African Restaurant</span>
+                    </div>
+                    <div class="open-dropdown">
+                        <span>Latest review</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="img/thumbnails/logo3.avif" alt="">
+                    </div>
+                    <div class="company-info">
+                        <p class="company-name">cafe1904.co.za</p>
+                        <p class="company-name2">cafe1904.co.za</p>
+                        <div class="company-info-stats">
+                            <img src="img/stars-3.5.svg" alt="">
+                            <span class="trustcore-review">
+                                <span class="trustcore">Trustscore</span>
+                                <span class="separator">&#124;</span>
+                                <span class="review">1 review</span>
+                            </span>
+                        </div>
+                        <p class="city">Capetown, United States</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="company-review-dropdown">
+                    <div class="review-icons">
+                        <img class="icon1" src="img/earth.png" alt="">
+                        <img class="icon2" src="img/message.png" alt="">
+                        <img class="icon3" src="img/phone.png" alt="">
+                    </div>
+                    <div class="review-category">
+                        <span class="symbols">&#124;</span>
+                        <span class="category-name">South African Restaurant</span>
+                    </div>
+                    <div class="open-dropdown">
+                        <span>Latest review</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="img/thumbnails/logo.avif" alt="">
+                    </div>
+                    <div class="company-info">
+                        <p class="company-name">cafe1904.co.za</p>
+                        <p class="company-name2">cafe1904.co.za</p>
+                        <div class="company-info-stats">
+                            <img src="img/stars-3.5.svg" alt="">
+                            <span class="trustcore-review">
+                                <span class="trustcore">Trustscore</span>
+                                <span class="separator">&#124;</span>
+                                <span class="review">1 review</span>
+                            </span>
+                        </div>
+                        <p class="city">Capetown, United States</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="company-review-dropdown">
+                    <div class="review-icons">
+                        <img class="icon1" src="img/earth.png" alt="">
+                        <img class="icon2" src="img/message.png" alt="">
+                        <img class="icon3" src="img/phone.png" alt="">
+                    </div>
+                    <div class="review-category">
+                        <span class="symbols">&#124;</span>
+                        <span class="category-name">South African Restaurant</span>
+                    </div>
+                    <div class="open-dropdown">
+                        <span>Latest review</span>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer>
+        <div class="container-footer">
+            <div class="top-footer">
+                <img class="logo" src="img/icons/logo-white.svg" alt="">
+            </div>
+            <div class="middle-footer">
+                <div class="about">
+                    <h3>About</h3>
+                    <ul class="about-list">
+                        <li>About us</li>
+                        <li>Jobs</li>
+                        <li>Contact</li>
+                        <li>Blog</li>
+                        <li>How Trustpilot works</li>
+                        <li>Transparency Report</li>
+                        <li>Press</li>
+                        <li>Investor Relations</li>
+                        <li>
+                            <img src="img/en-US.svg" alt="">
+                        </li>
+                    </ul>
+                </div>
+                <div class="community">
+                    <h3>Community</h3>
+                    <ul class="community-list">
+                        <li>Trust in reviews</li>
+                        <li>Help Center</li>
+                        <li>Log in</li>
+                        <li>Sign up</li>
+                    </ul>
+                </div>
+                <div class="businesses">
+                    <h3>Businesses</h3>
+                    <ul class="businesses-list">
+                        <li>Trustpilot Business</li>
+                        <li>Products</li>
+                        <li>Plans & Pricing</li>
+                        <li>Business Login</li>
+                        <li>Blog for Business</li>
+                    </ul>
+                </div>
+                <div class="follow">
+                    <h3>Follow us on</h3>
+                    <ul class="follow-list">
+                        <li>
+                            <img src="img/facebook.png" alt="">
+                        </li>
+                        <li>
+                            <img src="img/insta.png" alt="">
+                        </li>
+                        <li>
+                            <img src="img/link.png" alt="">
+                        </li>
+                        <li>
+                            <img src="img/x.png" alt="">
+                        </li>
+                        <li>
+                            <img src="img/yt.png" alt="">
+                        </li>
+                    </ul>
+                </div>
+                <div class="choose">
+                    <h3>Choose country</h3>
+                    <select class="select" name="" id="">
+                        <option value="">United States</option>
+                        <option value="">Suedish</option>
+                        <option value="">Italia</option>
+                        <option value="">France</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="bottom-footer">
+                <ul class="bottom-footer-list">
+                    <li>Legal</li>
+                    <li>Privacy Policy</li>
+                    <li>Terms & Conditions</li>
+                    <li>Guidelines for Reviewers</li>
+                    <li>System status</li>
+                    <li>Manage cookies</li>
+                    <li>Modern Slavery Statement</li>
+                </ul>
+                <span>© 2025 Trustpilot, Inc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

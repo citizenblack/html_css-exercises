@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid practice</title>
+</head>
+<body>
+    
+    <style>
+        .div-one {
+            background-color: lightblue;
+        }
+
+        .div-two {
+            background-color: lightcoral;
+        }
+
+        .container-one {
+            display: grid;
+            grid-template-columns: 100px 100px; /* set two columns with 100px each one*/
+            margin-bottom: 5px;
+        }
+
+        .container-two {
+            display: grid;
+            grid-template-columns: 100px 100px 200px; /* set 3 columns with 100px for the 2 first and 200px for the last*/
+        }
+
+        .div-three {
+            background-color: blueviolet;
+        }
+
+        .container-three {
+            display: grid;
+            grid-template-columns: 100px 1fr; /* set 2 columns with 100px for the first and the remain of space for the second*/
+            margin-top: 5px;
+        }
+
+        .container-four {
+            display: grid;
+            grid-template-columns: 100px 1fr 1fr;
+            margin-top: 5px;
+        }
+
+        .container-five {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            margin-top: 5px;
+            height: 300px;
+            column-gap: 10px; /* space between column */
+            row-gap: 10px; /* space between row */
+        }
+
+    </style>
+
+    <div class="container-one">
+        <div class="div-one">div 1</div>
+        <div class="div-two">div 2</div>
+    </div>
+
+    <div class="container-two">
+        <div class="div-one">100px</div>
+        <div class="div-two">100px</div>
+        <div class="div-three">200px</div>
+    </div>
+
+    <div class="container-three">
+        <div class="div-one">100px</div>
+        <div class="div-two">1fr</div>
+    </div>
+
+    <div class="container-four">
+        <div class="div-one">100px</div>
+        <div class="div-two">1fr</div>
+        <div class="div-one">1fr</div>
+    </div>
+
+    <div class="container-five">
+        <div class="div-one">1fr</div>
+        <div class="div-two">1fr</div>
+        <div class="div-one">1fr</div>
+        <div class="div-two">1fr</div>
+        <div class="div-one">1fr</div>
+        <div class="div-two">1fr</div>
+    </div>
+
+</body>
+</html>

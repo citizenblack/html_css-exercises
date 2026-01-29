@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Site d'annonce</title>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="flex flex-col sm:flex-row justify-between items-center p-4 bg-gray-800 text-white">
+        <h1 class="text-2xl font-bold">Site d'annonce</h1>
+        <nav>
+            <ul class="flex flex-col sm:flex-row sm:space-x-6 space-y-4 sm:space-y-0">
+                <li class="hover:underline cursor-pointer">+ Publier une annonce</li>
+                <li class="hover:underline cursor-pointer">Se connecter</li>
+                <li class="hover:underline cursor-pointer">Creer un compte</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="flex flex-col lg:flex-row p-6 gap-6">
+
+
+        <!-- Left Sidebar (Categories + Statistiques) -->
+        <aside class="w-full lg:w-1/6 space-y-6">
+            
+            <!-- Catégories -->
+            <nav class="bg-white p-4 rounded shadow h-auto">
+                <h2 class="font-bold text-lg mb-4 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h11M9 21V3M17 16h4M17 12h4M17 8h4"></path>
+                    </svg>
+                    Catégories
+                </h2>
+                <ul class="space-y-2">
+                    <li class="font-medium hover:underline cursor-pointer">Immobilier <span class="text-gray-500 text-sm">(25 000)</span></li>
+                    <ul class="ml-4 space-y-1">
+                        <li class="hover:underline cursor-pointer">Vente immobilière <span class="text-gray-500 text-sm">(200)</span></li>
+                        <ul class="ml-6 space-y-1">
+                            <li class="hover:underline cursor-pointer">Appartement <span class="text-gray-500 text-sm">(12)</span></li>
+                            <li class="hover:underline cursor-pointer">Maison</li>
+                            <li class="hover:underline cursor-pointer">Terrain</li>
+                        </ul>
+                        <li class="hover:underline cursor-pointer">Locations <span class="text-gray-500 text-sm">(3 000)</span></li>
+                        <ul class="ml-6 space-y-1">
+                            <li class="hover:underline cursor-pointer">Appartement</li>
+                            <li class="hover:underline cursor-pointer">Maison</li>
+                        </ul>
+                    </ul>
+                    <li class="font-medium hover:underline cursor-pointer">Véhicules</li>
+                    <li class="font-medium hover:underline cursor-pointer">Emploi</li>
+                    <li class="font-medium hover:underline cursor-pointer">Mode</li>
+                    <li class="font-medium hover:underline cursor-pointer">Électroniques</li>
+                    <li class="font-medium hover:underline cursor-pointer">Autres</li>
+                </ul>
+            </nav>
+
+            <!-- Statistiques -->
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold text-lg mb-4 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h11M9 21V3M17 16h4M17 12h4M17 8h4"></path>
+                    </svg>
+                    Statistiques
+                </h2>
+                <ul class="space-y-2 text-gray-700">
+                    <li class="flex justify-between">
+                        <span>Total d'annonces :</span> 
+                        <span class="font-semibold">50 234</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span>Annonceurs actifs :</span> 
+                        <span class="font-semibold">8 901</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span>Catégorie la plus populaire :</span> 
+                        <span class="font-semibold">Immobilier</span>
+                    </li>
+                </ul>
+            </div>
+
+        </aside>
+
+
+
+
+        <!-- Main Section -->
+        <!-- Section de publication d'une nouvelle annonce -->
+        <section class="flex-grow bg-white p-6 rounded shadow">
+            <div class="flex flex-col lg:flex-row gap-6">
+                <!-- Colonne gauche : Galerie d'images avec carrousel -->
+                <div class="lg:w-1/2 relative">
+                    <!-- Conteneur d'images défilantes -->
+                    <div class="relative overflow-hidden rounded shadow">
+                        <div id="carousel" class="flex transition-transform duration-500 ease-in-out">
+                            <img src="https://via.placeholder.com/500?text=Image+1" alt="Produit Image 1" class="w-full flex-shrink-0">
+                            <img src="https://via.placeholder.com/500?text=Image+2" alt="Produit Image 2" class="w-full flex-shrink-0">
+                            <img src="https://via.placeholder.com/500?text=Image+3" alt="Produit Image 3" class="w-full flex-shrink-0">
+                        </div>
+                    </div>
+        
+                    <!-- Boutons de navigation -->
+                    <button id="prevBtn" class="absolute left-2 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white rounded-full p-2 shadow hover:bg-gray-600">
+                        &#10094;
+                    </button>
+                    <button id="nextBtn" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white rounded-full p-2 shadow hover:bg-gray-600">
+                        &#10095;
+                    </button>
+                </div>
+        
+                <!-- Colonne droite : Informations produit -->
+                <div class="lg:w-1/2 space-y-4">
+                    <p class="text-sm text-gray-500">Vendu 112 fois depuis <strong>décembre 2021</strong></p>
+                    <h1 class="text-2xl font-bold">SPECIAL PROMO: 1000x Xanax-3mg</h1>
+        
+                    <!-- Tableau des caractéristiques -->
+                    <table class="w-full text-sm text-left border-collapse">
+                        <tr class="border-b">
+                            <th class="py-2 pr-4 font-medium text-gray-700">Type de produit</th>
+                            <td class="py-2">Physique</td>
+                        </tr>
+                        <tr class="border-b">
+                            <th class="py-2 pr-4 font-medium text-gray-700">Pays d'origine</th>
+                            <td class="py-2">États-Unis</td>
+                        </tr>
+                        <tr class="border-b">
+                            <th class="py-2 pr-4 font-medium text-gray-700">Quantité disponible</th>
+                            <td class="py-2">Illimitée</td>
+                        </tr>
+                        <tr class="border-b">
+                            <th class="py-2 pr-4 font-medium text-gray-700">Catégorie</th>
+                            <td class="py-2">Benzos</td>
+                        </tr>
+                    </table>
+        
+                    <!-- Sélection et boutons -->
+                    <div class="mt-4 space-y-4">
+                        <button class="w-full bg-orange-500 text-white px-6 py-2 rounded hover:bg-orange-600">
+                            Envoyer un message
+                        </button>
+                        <button class="w-full border border-gray-300 text-gray-700 px-6 py-2 rounded hover:bg-gray-200">
+                            Signaler cette annonce
+                        </button>
+                    </div>
+                </div>
+            </div>
+        
+            <!-- Section des onglets -->
+            <div class="mt-6">
+                <!-- Onglets -->
+                <ul class="flex border-b">
+                    <li class="mr-6">
+                        <a href="#" class="text-blue-500 font-medium pb-2 border-b-2 border-blue-500">Description</a>
+                    </li>
+                    <li class="mr-6">
+                        <a href="#" class="text-gray-500 hover:text-gray-700">Les annonces de vendeurs</a>
+                    </li>
+                </ul>
+        
+                <!-- Contenu de l'onglet actif -->
+                <div class="mt-4">
+                    <h3 class="text-lg font-bold">Description</h3>
+                    <p class="text-gray-700 mt-2">
+                        Produit pharmaceutique de qualité. Arrivera en excellent état avec des options de livraison discrète.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Script JavaScript pour le carrousel -->
+        <script>
+            const carousel = document.getElementById('carousel');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            let index = 0;
+        
+            prevBtn.addEventListener('click', () => {
+                if (index > 0) {
+                    index--;
+                    carousel.style.transform = `translateX(-${index * 100}%)`;
+                }
+            });
+        
+            nextBtn.addEventListener('click', () => {
+                if (index < carousel.children.length - 1) {
+                    index++;
+                    carousel.style.transform = `translateX(-${index * 100}%)`;
+                }
+            });
+        </script>
+        
+
+
+
+        
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="p-4 bg-gray-800 text-white">
+        <ul class="flex flex-col sm:flex-row justify-center space-x-6 space-y-4 sm:space-y-0">
+            <li class="hover:underline cursor-pointer">À propos</li>
+            <li class="hover:underline cursor-pointer">Blog</li>
+            <li class="hover:underline cursor-pointer">Politique de confidentialité</li>
+            <li class="hover:underline cursor-pointer">Conditions d'utilisation</li>
+        </ul>
+    </footer>
+
+</body>
+</html>

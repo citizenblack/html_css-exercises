@@ -1,0 +1,256 @@
+main {
+    background-color: #FCFBF3;
+    display: flex;
+    flex-direction: row;
+    padding-top: 50px;
+    padding-bottom: 80px;
+}
+
+.sidebar {
+    height: auto;
+    margin-left: 80px;
+    margin-right: 90px;
+    width: 380px;
+}
+
+.main-div {
+    height: auto;
+    margin-right: 150px;
+    flex: 1;
+}
+
+
+
+/* sort and result section */ 
+
+.sort-and-result {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sort {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.result-value, .sort-by {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.sort-select {
+    height: 50px;
+    width: 250px;
+    border-radius: 4px;
+    margin-left: 10px;
+    padding: 5px;
+}
+
+
+.sort-select, option {
+    font-size: 16px;
+    color: #1C1C1C;
+}
+
+
+
+/* info section  */ 
+
+.infos {
+    background-color: #C9F0FC;
+    height: 50px;
+    margin-top: 10px;
+    border-style: none;
+    border-radius: 1px;
+    display: flex; /* pour pouvoir utiliser align-item dans le paragaphe afin de l'aligner au centre du div*/
+}
+
+.infos p {
+    padding-left: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    align-items: center;
+}
+
+.infos span {
+    margin-left: 5px;
+    font-weight: 400;
+}
+
+
+/* card */
+
+.company-card {
+    /* background-color: #FFFFFF;
+    border-style: solid;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-color: rgb(183, 183, 183);;
+    border-width: 1px; */
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    cursor: pointer;
+}
+
+
+.image-size {
+    height: 72px;
+    width: 72px;
+}
+
+.company-logo {
+    width: 72px;
+    height: 94px;
+    margin-right: 20px;
+    padding-top: 15px;
+}
+
+.company-info {
+    flex: 1;
+}
+
+.company-logo img {
+    height: 28px;
+    width: 72px;
+}
+
+.company-info .company-name {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.company-info .company-name2 {
+    font-size: 14px;
+    margin-top: 3px;
+    color: #6A6A67;
+}
+
+.company-info-stats {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.company-info-stats img {
+    height: 20px;
+    width: 106px;
+    margin-right: 10px;
+}
+
+.company-info .trustcore {
+    font-size: 14px;
+    color: #6A6A67;
+}
+
+.company-info .separator {
+    font-size: 10px;
+    color: #6A6A67;
+}
+
+.company-info .review {
+    font-size: 14px;
+    color: #6A6A67;
+}
+
+.company-info .city {
+    font-size: 14px;
+    color: #6A6A67;
+}
+
+/* sub card*/
+
+.company-review-dropdown {
+    /* background-color: #FFFFFF; */
+    height: 50px;
+    /* border-style: solid;
+    border-width: 1px;
+    border-color: rgb(183, 183, 183);
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-top: 8px;
+}
+
+.review-icons {
+    display: flex;
+    margin-left: 10px;
+    width: 80px;
+}
+
+.review-category {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.open-dropdown {
+    width: 100px;
+}
+
+.review-icons img {
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+}
+
+.review-icons .icon1 {
+    margin-right: 10px;
+}
+
+.review-icons .icon2 {
+    margin-right: 10px;
+}
+
+.review-icons .icon3 {
+    margin-right: 10px;
+}
+
+.review-category .symbols {
+    font-size: 10px;
+    margin-right: 10px;
+}
+
+.review-category .category-name {
+    font-size: 12px;
+}
+
+.open-dropdown span {
+    font-size: 14px;
+    color: #205CD4;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.open-dropdown span:hover {
+    text-decoration: underline;
+}
+
+/*this box englobe company card*/
+
+.box {
+    background-color: #FFFFFF;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(183, 183, 183);
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: box-shadow 0.3s ease-in-out; /* Ajoute une transition fluide */
+}
+
+.box:hover {
+    box-shadow: 0 0 5px #6A6A67;
+}
+
+hr{
+    height: 1px ;
+    background-color: rgb(183, 183, 183);
+    border: none;
+}

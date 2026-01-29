@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Site d'annonce</title>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="flex flex-col sm:flex-row justify-between items-center p-4 bg-gray-800 text-white">
+        <h1 class="text-2xl font-bold">Site d'annonce</h1>
+        <nav>
+            <ul class="flex flex-col sm:flex-row sm:space-x-6 space-y-4 sm:space-y-0">
+                <li class="nav-item hover:underline cursor-pointer" data-section="publier">+ Publier une annonce</li>
+                <li class="nav-item hover:underline cursor-pointer" data-section="messages">Messages</li>
+                <li class="nav-item hover:underline cursor-pointer" data-section="user">Bonjour User</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="flex flex-col lg:flex-row p-6 gap-6">
+
+        <!-- Left Sidebar (Categories + Statistiques) -->
+        <aside class="w-full lg:w-1/6 space-y-6">
+            <nav class="bg-white p-4 rounded shadow h-auto">
+                <h2 class="font-bold text-lg mb-4">Mes annonces</h2>
+                <ul class="space-y-2">
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="en-ligne">En ligne (25)</li>
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="pause">En pause (7)</li>
+                </ul>
+            </nav>
+
+            <nav class="bg-white p-4 rounded shadow h-auto">
+                <h2 class="font-bold text-lg mb-4">Paramètres</h2>
+                <ul class="space-y-2">
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="address">Photo de profil</li>
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="account">Informations du compte</li>
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="address">Adresse</li>
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="password">Mot de passe</li>
+                </ul>
+            </nav>
+
+            <nav class="bg-white p-4 rounded shadow h-auto">
+                <h2 class="font-bold text-lg mb-4">Aides</h2>
+                <ul class="space-y-2">
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="account">Contactez le support</li>
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="delete">Supprimer le compte</li>
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="delete">Se déconnecter</li>
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="address">...</li>
+                    <li class="nav-item font-medium hover:underline cursor-pointer" data-section="address">...</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Section -->
+        <section id="main-content" class="flex-grow bg-white p-6 rounded shadow">
+            Sélectionnez un élément du menu pour afficher son contenu.
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="p-4 bg-gray-800 text-white">
+        <ul class="flex flex-col sm:flex-row justify-center space-x-6 space-y-4 sm:space-y-0">
+            <li class="hover:underline cursor-pointer">À propos</li>
+            <li class="hover:underline cursor-pointer">Blog</li>
+            <li class="hover:underline cursor-pointer">Politique de confidentialité</li>
+            <li class="hover:underline cursor-pointer">Conditions d'utilisation</li>
+        </ul>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.addEventListener('click', (event) => {
+                const section = event.target.getAttribute('data-section');
+                document.getElementById('main-content').innerHTML = getContent(section);
+            });
+        });
+
+        function getContent(section) {
+            const content = {
+                'publier': '<h2 class="text-xl font-bold">Publier une annonce</h2><p>Formulaire pour publier une annonce.</p>',
+                'messages': '<h2 class="text-xl font-bold">Messages</h2><p>Boîte de réception des messages.</p>',
+                'user': '<h2 class="text-xl font-bold">Profil utilisateur</h2><p>Informations et paramètres utilisateur.</p>',
+                'logout': '<h2 class="text-xl font-bold">Déconnexion</h2><p>Vous avez été déconnecté.</p>',
+                'en-ligne': '<h2 class="text-xl font-bold">Annonces en ligne</h2><p>Liste des annonces actuellement en ligne.</p>',
+                'pause': '<h2 class="text-xl font-bold">Annonces en pause</h2><p>Liste des annonces en pause.</p>',
+                'account': '<h2 class="text-xl font-bold">Compte</h2><p>Modifier les informations du compte.</p>',
+                'address': '<h2 class="text-xl font-bold">Adresse</h2><p>Modifier l adresse associée au compte.</p>',
+                'password': '<h2 class="text-xl font-bold">Mot de passe</h2><p>Changer votre mot de passe.</p>',
+                'delete': '<h2 class="text-xl font-bold">Suppression du compte</h2><p>Supprimer définitivement votre compte.</p>',
+            };
+            return content[section] || '<h2 class="text-xl font-bold">Erreur</h2><p>Section introuvable.</p>';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+.sidebar {
+    position: fixed;
+    left: 0; /*place l'element à gauche de la fenetre*/
+    bottom: 0; /*place l'element en bas de la fenetre*/
+    top: 60px;
+    background-color: white;
+    width: 72px;
+    z-index: 100;
+}
+
+.sidebar-link {
+    height: 80px;
+    margin-bottom: 2px;
+    display: flex;
+    justify-content: center; /* horizontal center*/
+    align-items: center; /* vertical center*/
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.sidebar-link:hover {
+    background-color: rgb(236, 234, 234);
+}
+
+.sidebar-link img {
+    height: 25px;
+    margin-bottom: 10px;
+}
+
+.sidebar-link div {
+    font-family: Roboto, Arial;
+    font-size: 10px ;
+}

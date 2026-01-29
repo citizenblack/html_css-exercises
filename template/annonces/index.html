@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Site d'annonce</title>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 flex justify-between items-center p-4 bg-gray-800 text-white shadow-md">
+        <h1 class="text-2xl font-bold">deals market</h1>
+        <!-- Menu Desktop -->
+        <nav class="hidden sm:block">
+            <ul class="flex space-x-6">
+                <li class="hover:underline cursor-pointer">+ Publier une annonce</li>
+                <li class="hover:underline cursor-pointer">Se connecter</li>
+                <li class="hover:underline cursor-pointer">Créer un compte</li>
+            </ul>
+        </nav>
+        <!-- Menu Hamburger -->
+        <div class="sm:hidden">
+            <button id="hamburger-btn" class="focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+        <!-- Menu Dropdown Mobile -->
+        <nav id="mobile-menu" class="hidden absolute top-16 left-0 w-full bg-gray-800 text-white shadow-md">
+            <ul class="flex flex-col space-y-4 p-4">
+                <li class="hover:underline cursor-pointer">+ Publier une annonce</li>
+                <li class="hover:underline cursor-pointer">Se connecter</li>
+                <li class="hover:underline cursor-pointer">Créer un compte</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="flex flex-col lg:flex-row p-6 gap-6">
+
+        <!-- Left Sidebar (Categories + Statistiques) -->
+        <aside class="hidden lg:block w-full lg:w-1/6 space-y-6">
+            <!-- Catégories -->
+            <nav class="bg-white p-4 rounded shadow h-auto sticky top-16 z-40">
+                <h2 class="font-bold text-lg mb-4 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h11M9 21V3M17 16h4M17 12h4M17 8h4"></path>
+                    </svg>
+                    Catégories
+                </h2>
+                <ul class="space-y-2">
+                    <li class="font-medium hover:underline cursor-pointer">Voitures <span class="text-gray-500 text-sm">(25 000)</span></li>
+                    <li class="font-medium hover:underline cursor-pointer">Deux roues</li>
+                    <li class="font-medium hover:underline cursor-pointer">Vêtements</li>
+                    <li class="font-medium hover:underline cursor-pointer">Chaussures</li>
+                    <li class="font-medium hover:underline cursor-pointer">Montres & Bijoux</li>
+                    <li class="font-medium hover:underline cursor-pointer">Accessoires & bagagerie</li>
+                    <li class="font-medium hover:underline cursor-pointer">Ordinateurs</li>
+                    <li class="font-medium hover:underline cursor-pointer">Téléphones & objets connectés</li>
+                    <li class="font-medium hover:underline cursor-pointer">Electroménages</li>
+                    <li class="font-medium hover:underline cursor-pointer">Appareils photo, audio & vidéo</li>
+                    <li class="font-medium hover:underline cursor-pointer">Consoles & Jeux vidéo</li>
+                    <li class="font-medium hover:underline cursor-pointer">Livres</li>
+                    <li class="font-medium hover:underline cursor-pointer">Autres</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Section -->
+        <section class="flex-grow bg-white p-6 rounded shadow">
+            <!-- Formulaire de recherche -->
+            <header class="mb-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 bg-white-100 py-4 px-6 rounded shadow">
+                <form class="flex flex-col lg:flex-row gap-4 w-full">
+                    <!-- Champ Emplacement -->
+                    <div class="flex-grow">
+                        <label for="location" class="block text-sm font-semibold text-gray-700">Emplacement</label>
+                        <select id="location" class="w-full p-2 border rounded">
+                            <option selected>Sélectionnez l'emplacement</option>
+                            <option value="1">Douala</option>
+                            <option value="2">Yaoundé</option>
+                            <option value="3">Limbé</option>
+                            <option value="4">Garoua</option>
+                        </select>
+                    </div>
+                    <!-- Champ de Recherche -->
+                    <div class="flex-grow">
+                        <label for="searchQuery" class="block text-sm font-semibold text-gray-700">Recherche</label>
+                        <input type="text" id="searchQuery" class="w-full p-2 border rounded" placeholder="Que recherchez-vous ?">
+                    </div>
+                    <!-- Bouton Rechercher -->
+                    <div class="flex-grow lg:w-auto">
+                        <label class="block text-sm font-semibold text-gray-700 invisible">Rechercher</label>
+                        <button type="submit" class="w-full lg:w-auto px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition">
+                            Rechercher
+                        </button>
+                    </div>
+                </form>
+                <!-- Tri des résultats -->
+                <div class="w-full lg:w-auto">
+                    <label for="sort" class="block text-sm font-semibold text-gray-700">Trier par</label>
+                    <select id="sort" class="w-full lg:w-auto p-2 border rounded mt-2">
+                        <option value="most-reviews">Plus récents</option>
+                        <option value="least-reviews">Plus vieux</option>
+                        <option value="lowest-price">Moins cher</option>
+                        <option value="highest-price">Plus cher</option>
+                    </select>
+                </div>
+            </header>
+
+            <!-- Grille des annonces -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Carte Exemple -->
+                <div class="p-4 bg-white shadow rounded-lg border border-gray-200 transform transition duration-300 ease-in-out hover:scale-105 hover:shadow-md">
+                    <div class="relative">
+                        <img src="https://i.blocketcdn.se/pictures/mobility/1401636941/04d1b91cf67d421493c80072a6362a87.webp?type=mob_iphone_vi_normal_retina" 
+                            alt="Image de l'annonce" 
+                            class="w-full h-48 object-cover rounded-t-lg">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="font-semibold text-lg text-gray-800">Titre de l'annonce</h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <p class="text-sm font-semibold text-blue-600">150 000 FCFA</p>
+                            <p class="text-sm text-gray-500">Douala, Littoral</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex items-center justify-between">
+                        <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition">Voir l'annonce</button>
+                        <p class="text-xs text-gray-400">17/01/2025</p>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-2">Nom du vendeur</p>
+                </div>
+
+                
+
+                <div class="bg-white border border-gray-200 rounded-lg shadow hover:shadow-lg overflow-hidden transition duration-300">
+                    <!-- Image -->
+                    <div class="relative w-full h-48">
+                        <img src="https://i.blocketcdn.se/pictures/mobility/1401636941/04d1b91cf67d421493c80072a6362a87.webp?type=mob_iphone_vi_normal_retina" alt="Produit" class="w-full h-full object-cover">
+                    </div>
+                
+                    <!-- Content -->
+                    <div class="p-4">
+                        <!-- Title -->
+                        <h3 class="font-medium text-gray-800 text-lg line-clamp-2">
+                            Veste gilet noir laine cuir vintage à col / wool leathereeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+                        </h3>
+                        
+                        <!-- Price -->
+                        <p class="text-blue-600 font-semibold text-xl mt-2">35 €</p>
+                
+                        <!-- Location and Date -->
+                        <p class="text-gray-500 text-sm mt-3">
+                            Paris 75019 19e Arrondissement <br>
+                            <span class="text-gray-400">aujourd'hui à 17:01</span>
+                        </p>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="p-4 bg-gray-800 text-white">
+        <ul class="flex flex-col sm:flex-row justify-center space-x-6 space-y-4 sm:space-y-0">
+            <li class="hover:underline cursor-pointer">À propos</li>
+            <li class="hover:underline cursor-pointer">Blog</li>
+            <li class="hover:underline cursor-pointer">Politique de confidentialité</li>
+            <li class="hover:underline cursor-pointer">Conditions d'utilisation</li>
+        </ul>
+    </footer>
+
+    <script>
+        // Toggle mobile menu
+        document.getElementById('hamburger-btn').addEventListener('click', function () {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

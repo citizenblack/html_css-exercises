@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Site d'annonce</title>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="flex flex-col sm:flex-row justify-between items-center p-4 bg-gray-800 text-white">
+        <h1 class="text-2xl font-bold">Site d'annonce</h1>
+        <nav>
+            <ul class="flex flex-col sm:flex-row sm:space-x-6 space-y-4 sm:space-y-0">
+                <li class="hover:underline cursor-pointer">+ Publier une annonce</li>
+                <li class="hover:underline cursor-pointer">Se connecter</li>
+                <li class="hover:underline cursor-pointer">Creer un compte</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="flex flex-col lg:flex-row p-6 gap-6">
+
+
+        <!-- Left Sidebar (Categories + Statistiques) -->
+        <aside class="w-full lg:w-1/6 space-y-6">
+            
+            <!-- Catégories -->
+            <nav class="bg-white p-4 rounded shadow h-auto">
+                <h2 class="font-bold text-lg mb-4 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h11M9 21V3M17 16h4M17 12h4M17 8h4"></path>
+                    </svg>
+                    Catégories
+                </h2>
+                <ul class="space-y-2">
+                    <li class="font-medium hover:underline cursor-pointer">Immobilier <span class="text-gray-500 text-sm">(25 000)</span></li>
+                    <ul class="ml-4 space-y-1">
+                        <li class="hover:underline cursor-pointer">Vente immobilière <span class="text-gray-500 text-sm">(200)</span></li>
+                        <ul class="ml-6 space-y-1">
+                            <li class="hover:underline cursor-pointer">Appartement <span class="text-gray-500 text-sm">(12)</span></li>
+                            <li class="hover:underline cursor-pointer">Maison</li>
+                            <li class="hover:underline cursor-pointer">Terrain</li>
+                        </ul>
+                        <li class="hover:underline cursor-pointer">Locations <span class="text-gray-500 text-sm">(3 000)</span></li>
+                        <ul class="ml-6 space-y-1">
+                            <li class="hover:underline cursor-pointer">Appartement</li>
+                            <li class="hover:underline cursor-pointer">Maison</li>
+                        </ul>
+                    </ul>
+                    <li class="font-medium hover:underline cursor-pointer">Véhicules</li>
+                    <li class="font-medium hover:underline cursor-pointer">Emploi</li>
+                    <li class="font-medium hover:underline cursor-pointer">Mode</li>
+                    <li class="font-medium hover:underline cursor-pointer">Électroniques</li>
+                    <li class="font-medium hover:underline cursor-pointer">Autres</li>
+                </ul>
+            </nav>
+
+            <!-- Statistiques -->
+            <div class="bg-white p-4 rounded shadow">
+                <h2 class="font-bold text-lg mb-4 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h11M9 21V3M17 16h4M17 12h4M17 8h4"></path>
+                    </svg>
+                    Statistiques
+                </h2>
+                <ul class="space-y-2 text-gray-700">
+                    <li class="flex justify-between">
+                        <span>Total d'annonces :</span> 
+                        <span class="font-semibold">50 234</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span>Annonceurs actifs :</span> 
+                        <span class="font-semibold">8 901</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span>Catégorie la plus populaire :</span> 
+                        <span class="font-semibold">Immobilier</span>
+                    </li>
+                </ul>
+            </div>
+
+        </aside>
+
+
+
+
+        <!-- Main Section -->
+        <!-- Section de publication d'une nouvelle annonce -->
+        <section class="flex-grow bg-white p-6 rounded shadow">
+            <h2 class="text-xl font-bold mb-4 flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-indigo-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path>
+                </svg>
+                Publier une nouvelle annonce
+            </h2>
+
+            <form class="space-y-4">
+                <!-- Titre -->
+                <div>
+                    <label class="block font-semibold">Titre de l'annonce</label>
+                    <input type="text" class="w-full p-2 border rounded" placeholder="Ex : Appartement 3 pièces à louer">
+                </div>
+
+                <!-- Catégorie -->
+                <div>
+                    <label class="block font-semibold">Catégorie</label>
+                    <select class="w-full p-2 border rounded">
+                        <option>Immobilier</option>
+                        <option>Véhicules</option>
+                        <option>Emploi</option>
+                        <option>Mode</option>
+                        <option>Électroniques</option>
+                        <option>Autres</option>
+                    </select>
+                </div>
+
+                <!-- Description -->
+                <div>
+                    <label class="block font-semibold">Description</label>
+                    <textarea class="w-full p-2 border rounded" rows="4" placeholder="Ajoutez une description détaillée..."></textarea>
+                </div>
+
+                <!-- Prix -->
+                <div>
+                    <label class="block font-semibold">Prix (€)</label>
+                    <input type="number" class="w-full p-2 border rounded" placeholder="Ex : 500">
+                </div>
+
+                <!-- Lieu -->
+                <div>
+                    <label class="block font-semibold">Lieu</label>
+                    <input type="text" class="w-full p-2 border rounded" placeholder="Ex : Paris, Lyon, Marseille...">
+                </div>
+
+                <!-- Ajout d'images -->
+                <div>
+                    <label class="block font-semibold">Ajouter des images</label>
+                    <input type="file" multiple class="w-full p-2 border rounded">
+                </div>
+
+                <!-- Bouton de publication -->
+                <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 w-full sm:w-auto">
+                    Publier l'annonce
+                </button>
+            </form>
+        </section>
+
+
+        
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="p-4 bg-gray-800 text-white">
+        <ul class="flex flex-col sm:flex-row justify-center space-x-6 space-y-4 sm:space-y-0">
+            <li class="hover:underline cursor-pointer">À propos</li>
+            <li class="hover:underline cursor-pointer">Blog</li>
+            <li class="hover:underline cursor-pointer">Politique de confidentialité</li>
+            <li class="hover:underline cursor-pointer">Conditions d'utilisation</li>
+        </ul>
+    </footer>
+
+</body>
+</html>

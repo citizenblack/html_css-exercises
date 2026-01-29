@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blocket Bostad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    <!-- Barre de navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="container mx-auto flex items-center justify-between p-4">
+            <a class="text-xl font-bold text-orange-500" href="#">Blocket</a>
+            <div class="flex space-x-4">
+                <button class="bg-orange-500 text-white px-4 py-2 rounded">+ Déposer une annonce</button>
+                <a class="text-gray-700 hover:text-black" href="#">Se connecter</a>
+                <a class="text-gray-700 hover:text-black" href="#">Créer un compte</a>
+            </div>
+        </div>
+        <div class="container mx-auto flex justify-center space-x-6 py-2 border-t">
+            <a class="text-gray-700 hover:text-black" href="#">Immobilier</a>
+            <a class="text-gray-700 hover:text-black" href="#">Véhicules</a>
+            <a class="text-gray-700 hover:text-black" href="#">Locations de vacances</a>
+            <a class="text-gray-700 hover:text-black" href="#">Emploi</a>
+            <a class="text-gray-700 hover:text-black font-semibold border-b-2 border-black" href="#">Mode</a>
+            <a class="text-gray-700 hover:text-black" href="#">Maison & Jardin</a>
+            <a class="text-gray-700 hover:text-black" href="#">Famille</a>
+            <a class="text-gray-700 hover:text-black" href="#">Électronique</a>
+            <a class="text-gray-700 hover:text-black" href="#">Loisirs</a>
+            <a class="text-gray-700 hover:text-black" href="#">Autres</a>
+        </div>
+    </nav>
+
+    <!-- Filtres de recherche -->
+    <div class="bg-white p-4 shadow-md mt-24 sticky top-16 z-40">
+        <div class="container mx-auto">
+            <form class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <select class="border p-2 rounded">
+                    <option selected>Tous types d'objets</option>
+                    <option value="1">Appartement</option>
+                    <option value="2">Maison</option>
+                    <option value="3">Chambre</option>
+                </select>
+                <input type="text" class="border p-2 rounded" placeholder="à Stockholm">
+                <button type="submit" class="bg-blue-500 text-white px-3 py-2 rounded text-sm">Rechercher</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Section des résultats -->
+    <div class="container mx-auto my-6">
+        <h5 class="mb-3 text-lg font-semibold">Votre dernière recherche : À louer à Stockholm (1)</h5>
+
+        <!-- Annonces -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+            <div class="bg-white shadow-md rounded-lg overflow-hidden">
+                <img src="https://i.blocketcdn.se/pictures/mobility/1401636941/04d1b91cf67d421493c80072a6362a87.webp?type=mob_iphone_vi_normal_retina" class="w-full">
+                <div class="p-4">
+                    <h6 class="font-semibold">2 pièces à louer à Viby Sollentuna près du train</h6>
+                    <p class="text-gray-600">48 m² - 2 pièces</p>
+                </div>
+            </div>
+            <div class="bg-white shadow-md rounded-lg overflow-hidden">
+                <img src="https://i.blocketcdn.se/pictures/mobility/1401636941/04d1b91cf67d421493c80072a6362a87.webp?type=mob_iphone_vi_normal_retina" class="w-full">
+                <div class="p-4">
+                    <h6 class="font-semibold">Bel appartement à louer à Stockholm, Bromsten</h6>
+                    <p class="text-gray-600">26 m² - 1 pièce</p>
+                </div>
+            </div>
+            <div class="bg-white shadow-md rounded-lg overflow-hidden">
+                <img src="https://i.blocketcdn.se/pictures/mobility/1401636941/04d1b91cf67d421493c80072a6362a87.webp?type=mob_iphone_vi_normal_retina" class="w-full">
+                <div class="p-4">
+                    <h6 class="font-semibold">Chambre avec entrée privée dans une maison</h6>
+                    <p class="text-gray-600">14 m² - 1 pièce</p>
+                </div>
+            </div>
+            <div class="bg-white shadow-md rounded-lg overflow-hidden">
+                <img src="https://i.blocketcdn.se/pictures/mobility/1401636941/04d1b91cf67d421493c80072a6362a87.webp?type=mob_iphone_vi_normal_retina" class="w-full">
+                <div class="p-4">
+                    <h6 class="font-semibold">Appartement dans une maison</h6>
+                    <p class="text-gray-600">160 m² - 5 pièces</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pied de page -->
+    <footer class="bg-gray-800 text-white mt-6 p-4 text-center">
+        <p>&copy; 2025 Blocket Bostad - Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

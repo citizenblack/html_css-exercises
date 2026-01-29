@@ -1,0 +1,164 @@
+.top-sidebar {
+    background-color: #FFFFFF;    
+    margin-left: 50px;
+    height: 520px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(183, 183, 183);
+    border-radius: 8px;
+}
+
+.location {
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.company-status {
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.subcategory {
+    height: 180px;
+}
+
+
+/* section location */
+
+.location-label {
+    font-size: 16px;
+    color: #1c1c1c;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.location-select {
+    height: 48px;
+    width: 278px;
+    border-radius: 5px;
+}
+
+.location-country {
+    margin-bottom: 10px;
+}
+
+.location-select {
+    padding: 16px 24px;
+    font-size: 15px;
+}
+
+.location-city {
+    margin-bottom: 20px;
+}
+
+.location-input {
+    padding: 16px 24px;
+    font-size: 15px;
+    width: 227px;
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 1px;
+}
+
+
+/*section company status */
+
+.company-status-label {
+    font-size: 16px;
+    color: #1c1c1c;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.verified {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-top: solid;
+    border-bottom: solid;
+    border-width: 1px;
+    border-color: rgb(220, 220, 220);
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.verified label {
+    color: #6A6A67;
+    font-size: 16px;
+    padding-top: 5px;
+}
+
+.verified input {
+    height: 24px;
+    width: 24px;
+}
+
+.claimed {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: solid;
+    border-width: 1px;
+    border-color: rgb(220, 220, 220);
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.claimed label {
+    color: #6A6A67;
+    font-size: 16px;
+    padding-top: 5px;
+}
+
+.claimed input {
+    height: 24px;
+    width: 24px;
+}
+
+
+/* subcategory section*/
+
+.subcategory {
+    display: flex;
+    flex-direction: column;
+}
+
+.subcategory label {
+    font-size: 16px;
+    color: #1c1c1c;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subcategory-button {
+    
+}
+
+.but1, .but2, .but3 {
+    padding: 0 16px;
+    background-color: #FFFFFF;
+    height: 40px;
+    color: #1c1c1c;
+    font-size: 14px;
+    border-radius: 5px;
+    border-width: 1px;
+    border-style: solid;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.but1:hover, .but2:hover, .but3:hover {
+    background-color: #A6C0F0;
+}
+

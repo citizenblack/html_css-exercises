@@ -1,0 +1,21 @@
+.top-section {
+    background-color: lightblue;
+    height: 1431px;
+    width: 1405px;
+    padding: 0px 0px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+}
+
+.banner {
+    background-color: blueviolet;
+    width: 1300px;
+    display: flex;
+    flex-direction: row;
+}
+
+.left-banner {
+    width: 400px;
+    background-color: lightcoral;
+}
